@@ -9,7 +9,7 @@ export interface QrModalProps {
   url?: string
 }
 
-export const PORTFOLIO_URL = 'https://portfolio-shikharthakur2404.vercel.app'
+export const PORTFOLIO_URL = 'https://builtbyshikhar.pages.dev'
 
 export const QrModal: React.FC<QrModalProps> = ({
   isOpen,
